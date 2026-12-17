@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/AdaptationPanel.tsx","./src/components/QuizRunner.tsx","./src/components/SummaryView.tsx","./src/data/questions.ts","./src/engine/adaptation.ts","./src/engine/storage.ts","./src/types/quiz.ts"],"version":"5.9.3"}
